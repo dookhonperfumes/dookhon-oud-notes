@@ -1,0 +1,6 @@
+site_name: Oud Notes
+site_url: https://dookhon-oud-notes.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
